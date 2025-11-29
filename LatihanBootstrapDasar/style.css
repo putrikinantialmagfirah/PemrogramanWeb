@@ -1,0 +1,18 @@
+.jumbotron{
+    padding-top: 6rem;
+}
+
+#Projects{
+    background-color: #a898c4;
+}
+
+.img-fixed {
+  height: 200px;     
+  width: 100%;       
+  object-fit: cover; 
+  object-position: center;
+}
+
+section{
+    padding-top: 5rem;
+}

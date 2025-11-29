@@ -1,0 +1,50 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      .grid-item{
+        @apply h-40 border-2 border-purple-950 flex justify-center items-center bg-purple-300 rounded-md
+      }
+
+      .coba-item{
+        @apply h-40 border-2 border-pink-800 flex justify-center items-center bg-pink-300 rounded-md
+      }
+    </style>
+  </head>
+
+  <body>  
+    <div class="bg-purple-200  md:bg-red-300 lg:bg-gray-200 border-violet-950  border-b-4">
+      <div class="sm:flex justify-between container mx-auto py-5">
+        <h1 class="text-base font-bolds text-purple-500 text-center">TailwindCSS</h1>
+        <ul class="flex text-purple-500 space-x-10 justify-center mt-5 sm:mt-0">
+            <li><a href="">About</a></li>
+            <li><a href="">Portofolio</a></li>
+        </ul>
+     </div>
+    </div>  
+
+    <div class="w-2/4 mx-auto my-5 border-2 border-gray-200 min-h-30 min-w-96 p-5 bg-gray-100 rounded-xl">
+        <h3 class= "text-3xl text-center mb-3 pb-3">Biografi</h3>
+        Assalamu'alaykum Warohmatullahi Wabarokatuh. Perkenalkan saya Putri Kinanti Kinanti Almagfirah seorang siswi SMKIT Ibnul Qayyim Makassar
+        jurusan Rekayasa Perangkat Lunak yang memiliki ketertarikan pada dunia pengembangan web serta topik seputar kesehatan mental dan psikologi.
+        Saya senang belajar hal baru, mengerjakan project kreatif, dan membuat desain atau website yang informatif serta bermanfaat bagi pengguna. 
+        Melalui berbagai project yang saya kerjakan, saya berusaha menggabungkan kemampuan teknis dengan minat saya pada edukasi mental health untuk 
+        membantu orang memahami diri mereka dengan cara yang lebih sederhana dan mudah diakses.
+    </div>
+
+     <h3 class= "text-3xl text-center mb-3 pb-3">Portofolio</h3>
+     <div class="w-4/6 my-5 mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 text-2xl">
+        <div class="grid-item">Project 1</div>
+        <div class="grid-item">Project 2</div>
+        <div class="grid-item">Project 3</div>
+        <div class="grid-item">Project 4</div>
+        <div class="coba-item">Project 5</div>
+        <div class="coba-item">Project 6</div>
+        <div class="coba-item">Project 7</div>
+        <div class="coba-item">Project 8</div>
+     </div>
+  </body>
+</html>
